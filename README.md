@@ -3,7 +3,7 @@ This project creates a dashboard out of my music listening history collected thr
 The csv files output from this script are:  
    - listen_history.csv containing track by track listen history.
    - artists.csv containing all of the artists for each track.
-   - genres.csv containing all of the generes for each track.
+   - genres.csv containing all of the genres for each track.
 
 # Weekly View
 <img width="1276" height="1049" alt="Screenshot 2026-07-14 144753" src="https://github.com/user-attachments/assets/90619061-d9d5-478d-a77e-6fac3040f3b5" />
