@@ -184,7 +184,7 @@ def full_artists(artists,collab):
     for i in range(len(artists)):
         results.append(artists[i])
         results.append(collab[i])
-    output = ' '.join(results)
+    output = ''.join(results)
     return output
 
 
